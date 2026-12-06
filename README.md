@@ -114,6 +114,18 @@ Option | Short | Description
 `--port <port>` | `-p <port>` | listen on specified port (default `<port>` is `8081`)
 `--help` | `-h` | display help for command options
 
+### Connecting to a replica set
+
+Use a standard MongoDB connection string with one or more seed hosts and the replica set name. For example, with the Docker environment variable:
+
+```sh
+ME_CONFIG_MONGODB_URL='mongodb://mongo1:27017,mongo2:27017,mongo3:27017/?replicaSet=rs0&authSource=admin'
+```
+
+The same value can be passed with `--url`/`-U`, or set as `mongodb.connectionString` in `config.js`. The MongoDB driver discovers the other replica-set members from the seed hosts. Replace the hostnames, `rs0`, and authentication database with the values for your deployment. If admin access is disabled, include the database to which the user authenticates or the database that should be opened instead of relying on `authSource=admin`.
+
+This connects to one replica set. To connect to separate MongoDB servers or clusters, use the multiple-connection configuration described below.
+
 ## Usage (Express middleware)
 
 **To mount as Express middleware (see `node_modules/mongo-express/app.js`):**
