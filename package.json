@@ -82,7 +82,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-unicorn": "^72.0.0",
-    "express-openid-connect": "^2.20.2",
+    "express-openid-connect": "^3.4.1",
     "file-loader": "^6.2.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
