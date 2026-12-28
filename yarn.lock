@@ -1229,21 +1229,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@codemirror/view@npm:^6.0.0, @codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.35.0, @codemirror/view@npm:^6.37.0, @codemirror/view@npm:^6.44.3":
-  version: 6.44.3
-  resolution: "@codemirror/view@npm:6.44.3"
+"@codemirror/view@npm:^6.0.0, @codemirror/view@npm:^6.17.0, @codemirror/view@npm:^6.23.0, @codemirror/view@npm:^6.27.0, @codemirror/view@npm:^6.35.0, @codemirror/view@npm:^6.37.0, @codemirror/view@npm:^6.44.5":
+  version: 6.44.5
+  resolution: "@codemirror/view@npm:6.44.5"
   dependencies:
     "@codemirror/state": "npm:^6.7.0"
     crelt: "npm:^1.0.6"
     style-mod: "npm:^4.1.0"
     w3c-keyname: "npm:^2.2.4"
-  checksum: 10/ed02579bfcbb84db02d08861fdc8f30acee765b84e1dc54fbb402ed0b878c808f6dec174a243fc35909123107599e817b0ad22eac71122fc9748ab597dc0958d
+  checksum: 10/8ae7bd6df2f98f1aa51d8e5295d5169515ae90022f0689e5c9df9b66dba490716f7d64a4bfadebf36486d777d7b6a19548e2dc0ccd8cf5c001291f5de8e05f83
   languageName: node
   linkType: hard
 
-"@cypress/code-coverage@npm:^4.1.3":
-  version: 4.1.3
-  resolution: "@cypress/code-coverage@npm:4.1.3"
+"@cypress/code-coverage@npm:^4.1.4":
+  version: 4.1.4
+  resolution: "@cypress/code-coverage@npm:4.1.4"
   dependencies:
     "@cypress/webpack-preprocessor": "npm:^6.0.0"
     chalk: "npm:4.1.2"
@@ -1260,7 +1260,7 @@ __metadata:
     babel-loader: ^8.3 || ^9 || ^10
     cypress: ">=15.10.0"
     webpack: ^4 || ^5
-  checksum: 10/06466ee01ef893cc31a38126583ef5c7a9d9813a9bf02ff3a815698ef843c67fad0d549d31a059e6fd0aca17fb92c0405ead5b56f5fe4135c3d1162168e22a14
+  checksum: 10/0a918c61ce6fe9707bb750057f99947078405b468ca0a44ab668361012e45f6a11306a62f048bde8a0409ae9dd41ed23452ddd93b8980a1954c8a95d7ae092c8
   languageName: node
   linkType: hard
 
@@ -5128,10 +5128,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.15.0, globals@npm:^17.7.0":
-  version: 17.15.0
-  resolution: "globals@npm:17.15.0"
-  checksum: 10/0051f5dfa091565380670fe3654eb062cc98b2db78855587d92489c9693d4b71fab107d26bee3951fffa65551d6afccfe16f8e66cd2859f05d813840c1dfbc07
+"globals@npm:^17.15.1, globals@npm:^17.7.0":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 10/b87261500f1c4719ad256a55322570323fb260458941f9fed2fdf5252b684610b8c1f20c30d03aa10588e96b20a75be3a2aed7d131fc61e95bf4778d1b55dd07
   languageName: node
   linkType: hard
 
@@ -5297,10 +5297,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-entities@npm:^2.6.0":
-  version: 2.6.0
-  resolution: "html-entities@npm:2.6.0"
-  checksum: 10/06d4e7a3ba6243bba558af176e56f85e09894b26d911bc1ef7b2b9b3f18b46604360805b32636f080e954778e9a34313d1982479a05a5aa49791afd6a4229346
+"html-entities@npm:^2.6.1":
+  version: 2.6.1
+  resolution: "html-entities@npm:2.6.1"
+  checksum: 10/e5bcb8c6780c54a434347b3e34d660b776a01315faf0bb52820a93641d47fe0dd2d1c321b0f3e6f35c3b42d76fee1006cf212cd7035698c6a8f5f2cff426d049
   languageName: node
   linkType: hard
 
@@ -6803,8 +6803,8 @@ __metadata:
     "@codemirror/language": "npm:^6.13.1"
     "@codemirror/state": "npm:^6.7.6"
     "@codemirror/theme-one-dark": "npm:^6.1.3"
-    "@codemirror/view": "npm:^6.44.3"
-    "@cypress/code-coverage": "npm:^4.1.3"
+    "@codemirror/view": "npm:^6.44.5"
+    "@cypress/code-coverage": "npm:^4.1.4"
     "@eslint/js": "npm:^10.0.1"
     "@fastify/busboy": "npm:^3.2.7"
     "@json2csv/plainjs": "npm:^7.0.8"
@@ -6842,8 +6842,8 @@ __metadata:
     file-loader: "npm:^6.2.0"
     flat: "npm:^6.0.1"
     free-swig: "npm:^1.5.5"
-    globals: "npm:^17.15.0"
-    html-entities: "npm:^2.6.0"
+    globals: "npm:^17.15.1"
+    html-entities: "npm:^2.6.1"
     husky: "npm:^9.1.7"
     jquery: "npm:^4.1.0"
     memorystore: "npm:^1.6.9"
@@ -6853,7 +6853,7 @@ __metadata:
     mongodb-memory-server: "npm:^11.4.0"
     mongodb-query-parser: "npm:^4.7.15"
     morgan: "npm:^1.12.1"
-    node-html-parser: "npm:^9.0.22"
+    node-html-parser: "npm:^9.0.23"
     nodemon: "npm:^3.1.11"
     picocolors: "npm:^1.1.1"
     qs: "npm:^6.17.2"
@@ -6861,7 +6861,7 @@ __metadata:
     serve-favicon: "npm:^2.5.1"
     style-loader: "npm:^4.0.0"
     supertest: "npm:^7.3.2"
-    webpack: "npm:^5.114.0"
+    webpack: "npm:^5.114.4"
     webpack-cli: "npm:^7.3.3"
   peerDependencies:
     express-openid-connect: "*"
@@ -7081,13 +7081,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:^9.0.22":
-  version: 9.0.22
-  resolution: "node-html-parser@npm:9.0.22"
+"node-html-parser@npm:^9.0.23":
+  version: 9.0.23
+  resolution: "node-html-parser@npm:9.0.23"
   dependencies:
     css-select: "npm:^7.0.0"
     entities: "npm:^8.0.0"
-  checksum: 10/8cb4c04ee201f893cdc414e2c301dab3448e16ecf419109db0587e3c4e0c23f0a07cc7ad0d652aeebf7d91c5f14bff5433a06ff8534d1e5c8a66199d0da28852
+  checksum: 10/35d09daa6c768c1050ddab53e2fe6e20d76b7b011c0fdc3a99afc3b2fbb11da451761ec88f26d9de19c6969eb09d852fcd9afe882d1de34ce962e626f2fa0030
   languageName: node
   linkType: hard
 
@@ -9497,9 +9497,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack@npm:^5.114.0":
-  version: 5.114.0
-  resolution: "webpack@npm:5.114.0"
+"webpack@npm:^5.114.4":
+  version: 5.114.4
+  resolution: "webpack@npm:5.114.4"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -9522,7 +9522,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10/2d23922130bcda48f0b564d430832980ce3d2e6150dc8ea4380f85134fd329c794a838d3cf490aee630a5827d7c44670b7e5b275fa3af3b0166118ab161bfa12
+  checksum: 10/6bda393f5d22f7479dd6c40137d13ce7e354e7f41fbc551e3ee872b6941e7ed0d75cbb58ed6fcdfaf53c86a7433839a42c96fedc1d376fa244481ddba7fb84b0
   languageName: node
   linkType: hard
 
