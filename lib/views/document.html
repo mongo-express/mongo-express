@@ -95,7 +95,8 @@
   <br />
   {% endif %}
 
-  <textarea class="col-md-12" id="document" name="document"{% if settings.read_only %} readonly="readonly"{% endif %}>{{ docString }}</textarea>
+  {# Swig leaves existing entities intact, but the browser decodes them in a textarea. #}
+  <textarea class="col-md-12" id="document" name="document"{% if settings.read_only %} readonly="readonly"{% endif %}>{{ docString | replace('&', '&amp;', 'g') }}</textarea>
   <br />
 
   <div>
