@@ -2,6 +2,7 @@ import {
   BSON, Binary, Long, ObjectId,
 } from 'mongodb';
 import { expect } from 'chai';
+import htmlParser from 'node-html-parser';
 import { createServer, getDocumentUrl } from '../../testHttpUtils.js';
 import {
   cleanAndCloseDb, initializeDb, getFirstDocumentId, testDbName as dbName, testCollection, testURLCollectionName,
@@ -133,6 +134,27 @@ describe('Router document', () => {
   });
 
   describe('PUT /db/<dbName>/<collection>/<document>', () => {
+    it('preserves literal HTML entities when editing another field', async () => {
+      const _id = new ObjectId();
+      const url = getDocumentUrl(dbName, urlColName, _id.toString());
+      const doc = {
+        _id,
+        title: 'A &amp; B',
+        nested: { text: 'A &amp;amp; B &lt; &gt; &quot; & < > "' },
+        status: 'before',
+      };
+      await testCollection(db).insertOne(doc);
+      try {
+        const res = await request.get(url).expect(200);
+        const value = htmlParser.parse(res.text).querySelector('textarea#document').text;
+        await request.put(url).send({ document: value.replace('before', 'after') }).expect(302);
+
+        expect(await testCollection(db).findOne({ _id })).to.deep.equal({ ...doc, status: 'after' });
+      } finally {
+        await testCollection(db).deleteOne({ _id });
+      }
+    });
+
     it('should update the document', async () => {
       const _id = new ObjectId();
       await testCollection(db).insertOne({ _id, testValue: 'before' });
