@@ -2,6 +2,8 @@ import { BSON, Binary, ObjectId } from 'mongodb';
 import { expect } from 'chai';
 import htmlParser from 'node-html-parser';
 
+import collectionRoutes from '../../../lib/routes/collection.js';
+import defaultConf from '../../testDefaultConfig.js';
 import { createServer } from '../../testHttpUtils.js';
 import {
   cleanAndCloseDb, initializeDb, testCollection, testCollectionName as collectionName, testDbName as dbName, testURLCollectionName as urlColName,
@@ -29,6 +31,24 @@ describe('Router collection', () => {
       request = server.request;
       close = server.close;
     }));
+
+  describe('aggregate pagination', () => {
+    for (const documentsPerPage of [1, '1']) {
+      it(`returns only the second item on page two with documentsPerPage=${JSON.stringify(documentsPerPage)}`, async () => {
+        const config = defaultConf();
+        config.options.documentsPerPage = documentsPerPage;
+        const routes = collectionRoutes(config);
+        const req = {
+          collection: testCollection(client),
+          query: { runAggregate: 'on', query: '[{$sort:{testItem:1}}]', skip: '1' },
+        };
+
+        const { items, count } = await routes._getItemsAndCount(req, routes._getQueryOptions(req));
+        expect(items.map((item) => item.testItem)).to.deep.equal([2]);
+        expect(count).to.equal(4);
+      });
+    }
+  });
 
   describe('GET /db/<dbName>/<collection> should return html', () => {
     it('No query - _getQuery.result={}', () => request
